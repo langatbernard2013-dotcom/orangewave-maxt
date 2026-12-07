@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OrangeWave Data — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="brand-mark">OW</span><span>OrangeWave <small>DATA</small></span></div>
+    <span class="demo-tag">DEMO SITE</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">FAST • SIMPLE • CONNECTED</p>
+      <h1>Choose your data.<br><span>Stay connected.</span></h1>
+      <p>Select a sample bundle below. This demonstration does not process real payments.</p>
+    </section>
+    <section>
+      <h2>Data bundles</h2>
+      <div id="packages" class="packages"></div>
+    </section>
+    <section id="checkout" class="checkout hidden">
+      <h2>Demo checkout</h2>
+      <p id="selected-summary"></p>
+      <label for="phone">Phone number (demo only)</label>
+      <input id="phone" type="tel" placeholder="e.g. 07xx xxx xxx" autocomplete="off">
+      <button id="pay-button">Simulate payment</button>
+      <p class="notice">Do not enter real payment details, passwords, or verification codes.</p>
+      <p id="status" role="status"></p>
+    </section>
+  </main>
+  <footer>OrangeWave Data is a fictional demonstration brand. No payment or data delivery occurs.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
